@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.setbyset.workouttimer",
+      "sha256_cert_fingerprints": [
+        "3C:5D:F2:64:C6:2E:94:8F:F2:06:8C:AE:9C:CF:45:9A:D5:01:C0:B5:1A:AB:24:21:A4:B6:B3:4F:FE:99:0F:E6",
+        "CA:87:6D:CB:5C:62:47:02:75:68:BA:8B:44:03:83:A9:3A:03:A4:5B:15:7E:1A:D8:EE:FF:8F:76:F6:E2:1E:D9",
+        "46:05:7E:EA:9D:D6:0A:07:F2:B7:6D:62:DD:48:CB:A6:7F:DC:65:58:92:3E:68:BF:04:AD:17:6A:17:08:44:83"
+      ]
+    }
+  }
+]
